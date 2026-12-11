@@ -32,10 +32,6 @@
         "icon": "groups",
         "links": [
             {
-                "name": "Team Members",
-                "url": "participants"
-            },
-            {
                 "name": "Our Discord",
                 "url": "open-community"
             },

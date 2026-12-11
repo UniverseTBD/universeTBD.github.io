@@ -5,7 +5,6 @@ import About from "../views/abouts/about.vue";
 import Sponsor from "../views/abouts/sponsor.vue";
 import Product from "../views/products/product.vue";
 import Research from "../views/researches/research.vue";
-import Participants from "../views/peoples/participants.vue";
 import Joinus from "../views/peoples/joinus.vue";
 import OpenCommunity from "../views/peoples/opencommunity.vue";
 
@@ -42,8 +41,7 @@ const router = createRouter({
 
     {
       path: "/people/participants",
-      name: "participants",
-      component: Participants,
+      redirect: { name: "about" },
     },
     {
       path: "/community/open",
